@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # scripts/benchmark_rws_writer.py
 """Benchmark TrajCenter RWS trajectory writer.

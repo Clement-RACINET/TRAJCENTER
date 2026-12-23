@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # tests/export/test_excel_exporter.py
 """Integration tests for :class:`trajcenter.export.excel_exporter.ExcelExporter`.

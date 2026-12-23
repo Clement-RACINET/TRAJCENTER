@@ -1,0 +1,396 @@
+{
+  "files": {
+    "tests/__init__.py": {
+      "body_sha256": "79dea218ed013361124b0f9610298e2f1905f25f693837595997dfda91b4a206",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "feade0df-9f0d-4f8d-aa50-25c683ae0d61",
+      "history": [
+        {
+          "body_sha256": "79dea218ed013361124b0f9610298e2f1905f25f693837595997dfda91b4a206",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "tests/cli/__init__.py": {
+      "body_sha256": "57f660daf180f496783675f562d4a08ad74bb8571ffabf11b9a34128c0092113",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "e646c64b-ab30-44d6-be35-b17f454fc8ac",
+      "history": [
+        {
+          "body_sha256": "57f660daf180f496783675f562d4a08ad74bb8571ffabf11b9a34128c0092113",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/cli/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "tests/convert/__init__.py": {
+      "body_sha256": "b5f2527765f89ea0fb742e852eeeeb3d4f974e07ca9bf56f4aed2a9931c64574",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "2d961e66-2424-46a4-bbfa-35b3debfb927",
+      "history": [
+        {
+          "body_sha256": "b5f2527765f89ea0fb742e852eeeeb3d4f974e07ca9bf56f4aed2a9931c64574",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/convert/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "tests/core/__init__.py": {
+      "body_sha256": "5b6dd60312b50afe0288be105ae090af0abc09328ab296b42853e44e14095228",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "20c397f7-1b11-4e58-b509-db34c998d0b6",
+      "history": [
+        {
+          "body_sha256": "5b6dd60312b50afe0288be105ae090af0abc09328ab296b42853e44e14095228",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/core/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "tests/export/__init__.py": {
+      "body_sha256": "140c68bd1504987ed3ba3f6b70661da7434d6f7e816d8ed2e664441aa7507e74",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "b29cbf2d-2ac8-4088-ac25-7529c70fe2d0",
+      "history": [
+        {
+          "body_sha256": "140c68bd1504987ed3ba3f6b70661da7434d6f7e816d8ed2e664441aa7507e74",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/export/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "tests/robot/__init__.py": {
+      "body_sha256": "ed6ad188b4fd400422036e9a50bad8d20118bf73b16ae7529379afe49fc080b8",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "d1a985cb-5012-4c8f-9252-3f231cb112a8",
+      "history": [
+        {
+          "body_sha256": "ed6ad188b4fd400422036e9a50bad8d20118bf73b16ae7529379afe49fc080b8",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/robot/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "tests/robot/errors/__init__.py": {
+      "body_sha256": "00abdb80f65c455dcfe9a4957641b8c96e3bce7560cfa02aa7bad4f240eedcc8",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "28492bc2-498f-421b-abf7-c3cffd7c7361",
+      "history": [
+        {
+          "body_sha256": "00abdb80f65c455dcfe9a4957641b8c96e3bce7560cfa02aa7bad4f240eedcc8",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/robot/errors/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "tests/store/__init__.py": {
+      "body_sha256": "1462321d5130edede4418739cb25d4c0442c3f12ba79e1ba8561d9747c3db1eb",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "33af1bd9-c368-4598-8f9d-ce883702d414",
+      "history": [
+        {
+          "body_sha256": "1462321d5130edede4418739cb25d4c0442c3f12ba79e1ba8561d9747c3db1eb",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/store/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "tests/ui/__init__.py": {
+      "body_sha256": "112c7c2d9d1cf17618ee5f96558961bcc149125e1284cd59693c23291748ef4d",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "5514da51-9857-459a-b269-04d72ba3bedd",
+      "history": [
+        {
+          "body_sha256": "112c7c2d9d1cf17618ee5f96558961bcc149125e1284cd59693c23291748ef4d",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "tests/ui/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "trajcenter/__init__.py": {
+      "body_sha256": "4461b3864870f73aa760b46fd6c69663945cf40dda84c293b5017d61e520b3cf",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "2cb8d73a-3074-43bf-af3d-be194bbff184",
+      "history": [
+        {
+          "body_sha256": "1d011e5ff7972f611d5e9664818dc0cabf7ac0c49d774acdc3b1ae8788723e43",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        },
+        {
+          "body_sha256": "14bcef016e54af7d3454821ef333cd0ceac79e066323eda01cc8483708d2c549",
+          "generated_at": "2026-12-23T08:41:13Z",
+          "operation": "repaired",
+          "revision": 2,
+          "version": 1
+        },
+        {
+          "body_sha256": "4461b3864870f73aa760b46fd6c69663945cf40dda84c293b5017d61e520b3cf",
+          "generated_at": "2026-12-23T08:59:44Z",
+          "operation": "recreated",
+          "revision": 1,
+          "version": 2
+        }
+      ],
+      "path": "trajcenter/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:59:44Z",
+      "version": 2
+    },
+    "trajcenter/cli/__init__.py": {
+      "body_sha256": "52ebc035e0a3863dfb2b2d9bdea0f71b9e343d7059a0ab27870606e367baa1a1",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "d11be381-89ad-45e9-bb3a-47a59ca03c79",
+      "history": [
+        {
+          "body_sha256": "1b3eb29568a25ccc8608c6df7664425286cb55898e03849ea0faf8c7d077106f",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        },
+        {
+          "body_sha256": "52ebc035e0a3863dfb2b2d9bdea0f71b9e343d7059a0ab27870606e367baa1a1",
+          "generated_at": "2026-12-23T08:58:57Z",
+          "operation": "updated",
+          "revision": 2,
+          "version": 1
+        }
+      ],
+      "path": "trajcenter/cli/__init__.py",
+      "revision": 2,
+      "updated_at": "2026-12-23T08:58:57Z",
+      "version": 1
+    },
+    "trajcenter/convert/__init__.py": {
+      "body_sha256": "b202574c915269f4d4ecb99068f1ec1dc3b80313e40236f3d823e43e25e828bd",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "47ff7b32-824f-4e19-8475-3b6f9f604249",
+      "history": [
+        {
+          "body_sha256": "b202574c915269f4d4ecb99068f1ec1dc3b80313e40236f3d823e43e25e828bd",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "trajcenter/convert/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "trajcenter/core/__init__.py": {
+      "body_sha256": "0a9e009a15b1fcab50e5fb910b849515d6ee817649ca6aef33ff691d181fa007",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "26c95483-2773-4678-bd19-8b3e805bf47b",
+      "history": [
+        {
+          "body_sha256": "0a9e009a15b1fcab50e5fb910b849515d6ee817649ca6aef33ff691d181fa007",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "trajcenter/core/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "trajcenter/export/__init__.py": {
+      "body_sha256": "34d4a032e0cb1cea6248711b5f36cbdd7fd2196c625378ba917083f402df775b",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "bae8d55c-6fe2-4e01-9214-f40d5e45191a",
+      "history": [
+        {
+          "body_sha256": "34d4a032e0cb1cea6248711b5f36cbdd7fd2196c625378ba917083f402df775b",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "trajcenter/export/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "trajcenter/robot/__init__.py": {
+      "body_sha256": "afe9c310c716e6aab67ce8f09fd0838814924e9e44a56613aee74083bddd6c36",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "bc253671-6eec-4a52-bcf5-42c2bb2e0d25",
+      "history": [
+        {
+          "body_sha256": "6baa60dbab621de55fdf9ac9103bc1fda23ad7f9f9c1a73842ba459f74edacde",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        },
+        {
+          "body_sha256": "afe9c310c716e6aab67ce8f09fd0838814924e9e44a56613aee74083bddd6c36",
+          "generated_at": "2026-12-23T08:58:57Z",
+          "operation": "updated",
+          "revision": 2,
+          "version": 1
+        }
+      ],
+      "path": "trajcenter/robot/__init__.py",
+      "revision": 2,
+      "updated_at": "2026-12-23T08:58:57Z",
+      "version": 1
+    },
+    "trajcenter/robot/errors/__init__.py": {
+      "body_sha256": "c57200d4fb1db7e089b3c4f734c65a78995f58c588c5f5d0a1e755454e7f5d17",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "4b2f49c4-4aee-481b-9c25-540ffad2f690",
+      "history": [
+        {
+          "body_sha256": "d63ca5fb55ddcbd45e18f05ba74ad3d54d6514cb232bcd4b4cc19976e0617511",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        },
+        {
+          "body_sha256": "c57200d4fb1db7e089b3c4f734c65a78995f58c588c5f5d0a1e755454e7f5d17",
+          "generated_at": "2026-12-23T08:58:57Z",
+          "operation": "updated",
+          "revision": 2,
+          "version": 1
+        }
+      ],
+      "path": "trajcenter/robot/errors/__init__.py",
+      "revision": 2,
+      "updated_at": "2026-12-23T08:58:57Z",
+      "version": 1
+    },
+    "trajcenter/store/__init__.py": {
+      "body_sha256": "377aadfcab436412e05b02a90fba46a92258c47ceb9690e36ee59cee94db1304",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "79504424-6667-450a-9ebe-01a7e0c8c3e9",
+      "history": [
+        {
+          "body_sha256": "377aadfcab436412e05b02a90fba46a92258c47ceb9690e36ee59cee94db1304",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        }
+      ],
+      "path": "trajcenter/store/__init__.py",
+      "revision": 1,
+      "updated_at": "2026-12-23T08:31:32Z",
+      "version": 1
+    },
+    "trajcenter/ui/__init__.py": {
+      "body_sha256": "f588e2d41fde98c4a95bb756440f541878f76cac4296db56919da0ad14c23470",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "3c1a2201-03d0-4a65-88ce-c233bbd56355",
+      "history": [
+        {
+          "body_sha256": "5581fd65657f2e4d70aedf2d13e4bc97e2d94cce8ccefbbc85e22efdf9db4d08",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        },
+        {
+          "body_sha256": "f588e2d41fde98c4a95bb756440f541878f76cac4296db56919da0ad14c23470",
+          "generated_at": "2026-12-23T08:58:57Z",
+          "operation": "updated",
+          "revision": 2,
+          "version": 1
+        }
+      ],
+      "path": "trajcenter/ui/__init__.py",
+      "revision": 2,
+      "updated_at": "2026-12-23T08:58:57Z",
+      "version": 1
+    },
+    "trajcenter/ui/screens/__init__.py": {
+      "body_sha256": "e662042e813ed41b476a503cb17fc86f380c3109da94fe367ce03de125076581",
+      "created_at": "2026-12-23T08:31:32Z",
+      "file_id": "69fa357a-3619-465b-b823-c1c0005d274b",
+      "history": [
+        {
+          "body_sha256": "c721919340c6cf4180919f3b8178a77d4a129d9e93c55cb167983ceb4cc6f7f7",
+          "generated_at": "2026-12-23T08:31:32Z",
+          "operation": "created",
+          "revision": 1,
+          "version": 1
+        },
+        {
+          "body_sha256": "e662042e813ed41b476a503cb17fc86f380c3109da94fe367ce03de125076581",
+          "generated_at": "2026-12-23T08:58:57Z",
+          "operation": "updated",
+          "revision": 2,
+          "version": 1
+        }
+      ],
+      "path": "trajcenter/ui/screens/__init__.py",
+      "revision": 2,
+      "updated_at": "2026-12-23T08:58:57Z",
+      "version": 1
+    }
+  },
+  "format_version": 1
+}

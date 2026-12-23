@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # trajcenter/convert/base.py
 """Abstract base class for all TrajCenter converters.

@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # trajcenter/core/trajectory.py
 """Central data model for TrajCenter v2 trajectory archives.

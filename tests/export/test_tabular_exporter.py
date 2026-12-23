@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # tests/export/test_tabular_exporter.py
 """Unit tests for tabular exporter DataFrame construction.

@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 site_name: TrajCenter
 site_description: Documentation utilisateur et référence API de TrajCenter

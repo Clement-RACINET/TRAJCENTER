@@ -1,7 +1,7 @@
 <!--
 SPDX-FileCopyrightText: 2026 Josselin Schumacker, Clément Racinet
 
-SPDX-License-Identifier: X11
+SPDX-License-Identifier: MIT
 -->
 
 <div align="center">
@@ -32,6 +32,7 @@ SPDX-License-Identifier: X11
 </div>
 
 ---
+
 TrajCenter is a Python and RAPID toolchain for preparing and transferring industrial trajectories to ABB RobotWare 6.x controllers through **ABB Robot Web Services (RWS)**.
 
 > **Version:** 2.0  
@@ -303,8 +304,7 @@ TrajCenter is archived in [Software Heritage](https://www.softwareheritage.org/)
 
 ## License and attribution
 
-TrajCenter was developed at LCFC — Arts et Métiers by
-**Josselin Schumacker** and **Clément Racinet**.
+TrajCenter was developed at LCFC — Arts et Métiers by **Josselin Schumacker** and **Clément Racinet**.
 
-This project is licensed under the **X11 License**. See the
+This project is licensed under the **MIT**. See the
 [`LICENSE`](./LICENSE) file for details.

@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # trajcenter/robot/errors/translate.py
 """Translation of transport-layer RWS exceptions into TrajCenter errors.

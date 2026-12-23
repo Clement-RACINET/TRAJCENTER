@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # scripts/exemples/basic_usage.py
 """Basic TrajCenter v2.4 save/load roundtrip example.

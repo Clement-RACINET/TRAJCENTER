@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # tests/robot/abb/errors/test_translate.py
 """Unit tests for :mod:`trajcenter.robot.errors.translate`.

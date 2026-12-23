@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # trajcenter/robot/reader.py
 """RWS reader - reads TrajCenter v2 RAPID variables from the ABB controller.

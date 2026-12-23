@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # scripts/run_trajcenter_supervisor.py
 """Run the TrajCenter v2 RWS subscription supervisor.

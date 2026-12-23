@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # scripts/exemples/_demo_utils.py
 """Shared helpers for TrajCenter v2.4 demonstration scripts.

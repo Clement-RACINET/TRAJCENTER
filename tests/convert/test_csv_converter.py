@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 C. RACINET
 #
-# SPDX-License-Identifier: X11
+# SPDX-License-Identifier: MIT
 
 # tests/test_csv_converter.py
 """Unit tests for :mod:`trajcenter.convert.csv_converter`.
