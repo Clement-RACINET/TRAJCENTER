@@ -1,0 +1,25 @@
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "TRAJCENTER"
+abstract: >-
+  TRAJCENTER transfers trajectory data from a PC into memory,
+  designed for large trajectories (ABB robots).
+authors:
+  - family-names: "Racinet"
+    given-names: "Clément"
+    orcid: "https://orcid.org/0009-0007-3547-4803"
+    affiliation: "LCFC"
+  - family-names: "Schumacker"
+    given-names: "Josselin"
+    affiliation: "LCFC"
+
+repository-code: "https://gitlab.ensam.eu/lcfc/trajcenter"
+url: "https://trajcenter-b28925.gitlab-pages.ensam.eu/"
+license: MIT
+version: 2
+keywords:
+  - robotics
+  - ABB
+  - trajectory
+  - RAPID
+  - LCFC

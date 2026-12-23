@@ -14,7 +14,7 @@ SPDX-License-Identifier: MIT
   <img alt="Version" src="https://img.shields.io/badge/version-2.0-blue">
   <img alt="RobotWare" src="https://img.shields.io/badge/ABB%20RobotWare-6.08%20%7C%206.15-red">
   <img alt="Interface" src="https://img.shields.io/badge/transport-ABB%20RWS-informational">
-  <img alt="License" src="https://img.shields.io/badge/license-X11-green">
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
   <a href="https://archive.softwareheritage.org/browse/origin/?origin_url=https://gitlab.ensam.eu/lcfc/trajcenter">
     <img alt="Software Heritage" src="https://archive.softwareheritage.org/badge/origin/https://gitlab.ensam.eu/lcfc/trajcenter/">
   </a>
@@ -242,6 +242,7 @@ trajcenter/
 ├── trajectory_files/    # Example source files
 ├── trajectory_store/    # Local .trajcenter archives
 ├── trajectory_exports/  # Export destination
+├── CITATION.cff
 ├── pixi.toml
 ├── pyproject.toml
 └── README.md
@@ -276,7 +277,7 @@ Main contribution rules:
 
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://gitlab.ensam.eu/lcfc/trajcenter/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://gitlab.ensam.eu/lcfc/trajcenter)
 
-TrajCenter is archived in [Software Heritage](https://www.softwareheritage.org/), which provides a permanent, citable identifier (SWHID) for the source code. If you use TrajCenter in your work, please cite it as:
+TrajCenter is archived in [Software Heritage](https://www.softwareheritage.org/), which provides a permanent, citable identifier (SWHID) for the source code. The citation metadata is available in [`CITATION.cff`](https://gitlab.ensam.eu/lcfc/trajcenter/-/blob/main/CITATION.cff). If you use TrajCenter in your work, please cite it as:
 
 > Schumacker, J., & Racinet, C. (2026). _TrajCenter_ (Version 2.0) [Computer software].
 > LCFC, Arts et Métiers.
@@ -304,7 +305,8 @@ TrajCenter is archived in [Software Heritage](https://www.softwareheritage.org/)
 
 ## License and attribution
 
-TrajCenter was developed at LCFC — Arts et Métiers by **Josselin Schumacker** and **Clément Racinet**.
+TrajCenter was developed at LCFC — Arts et Métiers by
+**Josselin Schumacker** and **Clément Racinet**.
 
-This project is licensed under the **MIT**. See the
-[`LICENSE`](./LICENSE) file for details.
+This project is licensed under the **MIT License**. See the
+[`LICENSE`](https://gitlab.ensam.eu/lcfc/trajcenter/-/blob/main/LICENSE) file for details.
