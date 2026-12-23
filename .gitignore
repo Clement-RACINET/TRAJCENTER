@@ -136,3 +136,5 @@ archives/
 trajectory_files/
 *.ppt
 *.pptx
+public/
+site/
